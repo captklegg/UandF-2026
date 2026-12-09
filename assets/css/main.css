@@ -5004,6 +5004,18 @@ section.main {
 		  border-top: 1px solid #F3F4F6;
 		}
 
+/* Links inside the white FAQ answer boxes */
+.faq-answer a {
+	color: #880808;
+	font-weight: 600;
+	border-bottom: 1px solid rgba(136, 8, 8, 0.5);
+}
+
+.faq-answer a:hover {
+	color: #5a0505;
+	border-bottom-color: #5a0505;
+}
+
 /* ---- Seasons page ---- */
 .season-start {
 	font-style: italic;
