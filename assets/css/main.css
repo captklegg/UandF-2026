@@ -5143,6 +5143,7 @@ section.main {
 .press-kit {
 	list-style: none;
 	padding-left: 0;
+	text-align: center;
 }
 
 .press-kit-heading {
