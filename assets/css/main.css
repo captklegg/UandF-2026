@@ -4786,7 +4786,7 @@ input, select, textarea {
 }
 
 /* Media query for small screens (e.g., mobile) */
-@media (max-width: 1800px) {
+@media (max-width: 736px) {
   .flex-item {
     flex-basis: 100%; /* Items take up the full width, effectively stacking */
   }
@@ -5003,3 +5003,136 @@ section.main {
 		  line-height: 1.7;
 		  border-top: 1px solid #F3F4F6;
 		}
+
+/* ---- Seasons page ---- */
+.season-start {
+	font-style: italic;
+	color: #e0e0e0;
+	background-color: rgba(0, 0, 0, 0.6);
+	padding: 1em 1.5em;
+}
+
+.season {
+	display: flex;
+	gap: 2em;
+	align-items: flex-start;
+	margin: 0 0 2em 0;
+	padding: 1.75em;
+	background-color: rgba(0, 0, 0, 0.7);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.season-cover {
+	flex: 0 0 180px;
+}
+
+.season-cover img {
+	display: block;
+	width: 100%;
+	height: auto;
+	box-shadow: 0 0.5em 1.5em rgba(0, 0, 0, 0.6);
+}
+
+.season-cover-placeholder {
+	aspect-ratio: 5 / 8;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1em;
+	text-align: center;
+	font-family: "Crimson Text", Georgia, serif;
+	font-size: 1.4em;
+	color: #f8f8ff;
+	background: linear-gradient(160deg, #3a0606, #0a0a0a);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.season-info {
+	flex: 1 1 auto;
+}
+
+.season-info h2 {
+	margin-bottom: 0.5em;
+}
+
+.season-number {
+	margin: 0 0 0.25em 0;
+	font-size: 0.8em;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: #d0d0d0;
+}
+
+.season-tag {
+	display: inline-block;
+	margin-left: 0.5em;
+	padding: 0 0.6em;
+	border: 1px solid currentColor;
+	border-radius: 3px;
+	font-size: 0.85em;
+	letter-spacing: 0.05em;
+}
+
+.season-tag.free {
+	color: #8fd18f;
+}
+
+.season-tag.patreon {
+	color: #fe2712;
+}
+
+.season-note {
+	font-size: 0.9em;
+	color: #d0d0d0;
+}
+
+@media (max-width: 736px) {
+	.season {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.season-cover {
+		flex-basis: auto;
+		width: 60%;
+		max-width: 220px;
+	}
+
+	.season-info {
+		width: 100%;
+	}
+}
+
+/* ---- About page ---- */
+.about-panel {
+	background-color: rgba(0, 0, 0, 0.7);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	padding: 2em;
+}
+
+.about-panel h2,
+.about-panel h3 {
+	text-align: center;
+}
+
+.about-panel .image.mike {
+	display: block;
+	width: fit-content;
+	max-width: 100%;
+	margin: 0 auto 2em auto;
+}
+
+@media (max-width: 736px) {
+	.about-panel {
+		padding: 1.25em;
+	}
+}
+
+.press-kit {
+	list-style: none;
+	padding-left: 0;
+}
+
+.press-kit-heading {
+	margin-top: 3em;
+}
