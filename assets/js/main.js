@@ -118,7 +118,13 @@
 		});
 
 	// Scrolly.
-		$('.scrolly').scrolly();
+		// Stop just below the sticky nav (it's hidden on small screens, so no offset there).
+		$('.scrolly').scrolly({
+			offset: function() {
+				var $n = $('#nav');
+				return $n.is(':visible') ? $n.outerHeight() + 16 : 0;
+			}
+		});
 
 	// Background.
 		$wrapper._parallax(0.925);

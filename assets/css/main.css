@@ -3237,6 +3237,8 @@ input, select, textarea {
 		position: relative;
 		z-index: 1;
 		overflow: hidden;
+		/* "clip" hides overflow like "hidden" but still lets the nav be sticky */
+		overflow: clip;
 	}
 
 		#wrapper > .bg {
@@ -3675,7 +3677,6 @@ input, select, textarea {
 /* Nav */
 
 	#nav {
-		color: file:///C:/Users/User/OneDrive/Documents/GitHub/UandF%20testing%20Mar%2026/Underwood-Test-Site-2026/index.html;
 		display: -moz-flex;
 		display: -webkit-flex;
 		display: -ms-flex;
@@ -3690,10 +3691,13 @@ input, select, textarea {
 		margin: -4rem auto 0 auto;
 		overflow: hidden;
 		padding: 0 2rem 0 0;
-		position: relative;
+		/* Sticky: scrolls with the page until it reaches the top, then stays there */
+		position: -webkit-sticky;
+		position: sticky;
+		top: 0;
 		width: calc(100% - 4rem);
 		max-width: 72rem;
-		z-index: 2;
+		z-index: 3;
 		border: 1px solid #181818;
 	}
 
@@ -5148,4 +5152,11 @@ section.main {
 
 .press-kit-heading {
 	margin-top: 3em;
+}
+
+/* Keep section headings clear of the sticky nav when arriving from another page */
+@media screen and (min-width: 981px) {
+	section.main[id] {
+		scroll-margin-top: 5rem;
+	}
 }
