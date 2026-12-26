@@ -3830,7 +3830,7 @@ input, select, textarea {
 /* Main */
 
 	#main {
-		/*background-color: #ffffff;*/
+		background-color: rgba(0, 0, 0, .85);
 		position: relative;
 		margin: 0 auto;
 		width: calc(100% - 4rem);
