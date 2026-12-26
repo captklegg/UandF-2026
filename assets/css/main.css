@@ -5121,7 +5121,7 @@ section.main {
 
 /* ---- About page ---- */
 .about-panel {
-	background-color: rgba(0, 0, 0, 0.7);
+	/* background-color: rgba(0, 0, 0, 0.7); */
 	border: 1px solid rgba(255, 255, 255, 0.12);
 	padding: 2em;
 }
